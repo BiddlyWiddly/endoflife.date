@@ -29,17 +29,17 @@ releases:
     releaseDate: 2023-03-01
     eoas: 2027-06-30
     eol: 2029-06-30
-    latest: "2023.12.20260727.0"
-    latestReleaseDate: 2026-08-04
-    link: https://aws.amazon.com/about-aws/whats-new/2023/03/amazon-linux-2023/
+    latest: "2023.12.20260817"
+    latestReleaseDate: 2026-08-17
+    link: https://docs.aws.amazon.com/linux/al2023/release-notes/relnotes-2023.12.20260817.html
 
   - releaseCycle: "2"
     releaseDate: 2018-06-26
     eoas: 2026-06-30
     eol: 2026-06-30
-    latest: "2.0.20260727.0"
-    latestReleaseDate: 2026-08-04
-    link: https://aws.amazon.com/about-aws/whats-new/2018/06/announcing-amazon-linux-2-with-long-term-support/
+    latest: "2.0.20260817.0"
+    latestReleaseDate: 2026-08-17
+    link: https://docs.aws.amazon.com/AL2/latest/relnotes/relnotes-20260817.html
 
   - releaseCycle: "2018.03"
     releaseLabel: "AMI 2018.03"
